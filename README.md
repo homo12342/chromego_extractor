@@ -17,7 +17,7 @@ A python script to extract ChromeGo Proxies
 
 ## 使用说明
 ### 订阅链接：
-> 本项目已配置Github Actions自动运行，最近提取于：`UTC 2026-12-21 04:01:17`
+> 本项目已配置Github Actions自动运行，最近提取于：`UTC 2026-12-21 20:49:11`
 
 - Clash Meta (不带WARP):
   
